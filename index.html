@@ -25,7 +25,7 @@ section{padding:70px 18px;max-width:1100px;margin:auto}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
 .photo-card{background:#fffdfb;padding:12px 12px 20px;border-radius:7px;box-shadow:0 10px 30px #75465212;transform:rotate(var(--tilt));transition:transform .25s,box-shadow .25s}
 .photo-card:hover{transform:rotate(0) translateY(-5px);box-shadow:0 16px 35px #75465222}
-.photo-card img{width:100%;height:340px;object-fit:cover;border-radius:4px;display:block}
+.photo-card img{width:100%;height:auto;object-fit:contain;border-radius:4px;display:block}
 .photo-card p{text-align:center;font-size:1.05rem;line-height:1.5;margin:15px 8px 0}
 .divider{text-align:center;color:#c18b96;font-size:28px;letter-spacing:10px;margin:5px}
 .letter-section{text-align:center;padding-top:30px;padding-bottom:90px}
@@ -39,7 +39,7 @@ section{padding:70px 18px;max-width:1100px;margin:auto}
 .reveal{text-align:center;margin:40px 0}
 footer{text-align:center;padding:30px 15px 45px;color:#9c7a82;font-size:14px}
 @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:520px){.photo-card img{height:290px}.hero{min-height:90svh}section{padding:55px 16px}}
+@media(max-width:520px){.hero{min-height:90svh}section{padding:55px 16px}}
 </style>
 </head>
 <body>
