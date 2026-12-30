@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8eeee">
+<title>Para Maria Rita, com amor ❤️</title>
+<style>
+:root{--rose:#b86f7d;--wine:#754652;--cream:#fff9f5;--pink:#f6e4e5;--ink:#563d43}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#fff9f5,#f8e9eb 55%,#fff8f3);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#d7a2ac;font-size:clamp(50px,10vw,100px);opacity:.25}
+.hero:before{top:8%;left:8%;transform:rotate(-20deg)}.hero:after{bottom:8%;right:8%;transform:rotate(20deg)}
+.hero-inner{max-width:720px;position:relative;z-index:1}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:var(--rose)}
+h1{font-size:clamp(2.5rem,8vw,5.4rem);font-weight:normal;line-height:1.08;color:var(--wine);margin:20px 0}
+.hero p{font-size:clamp(1.1rem,3vw,1.4rem);line-height:1.7}
+button,.button{border:0;border-radius:999px;background:var(--rose);color:white;padding:15px 25px;font:15px Arial,sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 8px 24px #b86f7d30;transition:.2s}
+button:hover,.button:hover{transform:translateY(-2px);background:var(--wine)}
+section{padding:70px 18px;max-width:1100px;margin:auto}
+.section-title{text-align:center;font-size:clamp(2rem,5vw,3rem);font-weight:normal;color:var(--wine);margin:0 0 12px}
+.section-sub{text-align:center;line-height:1.6;margin:0 auto 38px;max-width:600px;color:#876a70}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.photo-card{background:#fffdfb;padding:12px 12px 20px;border-radius:7px;box-shadow:0 10px 30px #75465212;transform:rotate(var(--tilt));transition:transform .25s,box-shadow .25s}
+.photo-card:hover{transform:rotate(0) translateY(-5px);box-shadow:0 16px 35px #75465222}
+.photo-card img{width:100%;height:340px;object-fit:cover;border-radius:4px;display:block}
+.photo-card p{text-align:center;font-size:1.05rem;line-height:1.5;margin:15px 8px 0}
+.divider{text-align:center;color:#c18b96;font-size:28px;letter-spacing:10px;margin:5px}
+.letter-section{text-align:center;padding-top:30px;padding-bottom:90px}
+.letter-card{max-width:760px;margin:auto;background:#fffaf7;border:1px solid #ead5d6;border-radius:18px;padding:clamp(25px,6vw,55px);box-shadow:0 18px 50px #75465212}
+.letter-card .small{letter-spacing:.16em;font:12px Arial,sans-serif;text-transform:uppercase;color:#b17a83}
+.letter-card h2{font-size:clamp(2rem,6vw,3.5rem);font-weight:normal;font-style:italic;color:var(--wine);margin:18px 0 28px}
+.letter-card p{font-size:clamp(1.05rem,2.5vw,1.3rem);line-height:1.9;text-align:left;margin:20px 0}
+.gratidao{font-size:clamp(2rem,7vw,3.6rem);font-style:italic;color:var(--rose);margin:24px 0}
+.signature{text-align:center!important;color:var(--wine);font-style:italic;margin-top:35px!important}
+.hidden-letter{display:none}.hidden-letter.show{display:block;animation:fadeUp 1.1s ease}
+.reveal{text-align:center;margin:40px 0}
+footer{text-align:center;padding:30px 15px 45px;color:#9c7a82;font-size:14px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){.photo-card img{height:290px}.hero{min-height:90svh}section{padding:55px 16px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Uma pequena surpresa feita com carinho</div>
+    <h1>Maria Rita,<br>isso é para você ❤️</h1>
+    <p>Algumas lembranças, alguns sentimentos e uma mensagem que eu queria que você lesse com calma.</p>
+    <button onclick="document.querySelector('#memorias').scrollIntoView({behavior:'smooth'})">Abrir nossa história</button>
+  </div>
+</header>
+
+<section id="memorias">
+  <h2 class="section-title">Pequenos momentos, grandes lembranças</h2>
+  <p class="section-sub">Cada foto guarda um pedacinho de algo especial. E poder viver esses momentos ao seu lado é motivo de muita gratidão.</p>
+  <div class="gallery">
+    <article class="photo-card" style="--tilt:-1deg"><img src="fotos/foto01.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Um daqueles momentos que eu quero guardar para sempre.</p></article>
+    <article class="photo-card" style="--tilt:1deg"><img src="fotos/foto02.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Que bom que a vida nos permitiu viver isso juntos.</p></article>
+    <article class="photo-card" style="--tilt:-1.2deg"><img src="fotos/foto03.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Uma lembrança bonita de um dia especial.</p></article>
+    <article class="photo-card" style="--tilt:1.2deg"><img src="fotos/foto04.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Ao seu lado, até os momentos simples ganham significado.</p></article>
+    <article class="photo-card" style="--tilt:-.8deg"><img src="fotos/foto05.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Gratidão por cada encontro e cada sorriso.</p></article>
+    <article class="photo-card" style="--tilt:1deg"><img src="fotos/foto06.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Uma foto, tantas coisas que eu sinto.</p></article>
+    <article class="photo-card" style="--tilt:-1deg"><img src="fotos/foto07.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Que a gente continue colecionando momentos assim.</p></article>
+    <article class="photo-card" style="--tilt:1.3deg"><img src="fotos/foto08.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Seu sorriso sempre deixa tudo mais bonito.</p></article>
+    <article class="photo-card" style="--tilt:-1deg"><img src="fotos/foto09.jpg" alt="Foto de vocês juntos" loading="lazy"><p>Mais uma lembrança que mora com carinho em mim.</p></article>
+    <article class="photo-card" style="--tilt:.7deg"><img src="fotos/foto10.jpg" alt="Foto de vocês juntos" loading="lazy"><p>E que essa seja só uma pequena parte da nossa história.</p></article>
+  </div>
+</section>
+
+<div class="divider">♡ ✧ ♡</div>
+<section class="letter-section">
+  <div class="reveal" id="revealPrompt">
+    <p class="section-sub">E antes de terminar, tem uma coisa que eu queria te dizer...</p>
+    <button onclick="showLetter()">Ler uma cartinha ❤️</button>
+  </div>
+  <article class="letter-card hidden-letter" id="letter">
+    <div class="small">Uma carta para você</div>
+    <h2>Meu bem...</h2>
+    <p>Você foi a melhor coisa que me aconteceu neste ano.</p>
+    <p>Se existe uma palavra que pode resumir tudo isso, é...</p>
+    <div class="gratidao">Gratidão.</div>
+    <p>Gratidão por você escolher e aceitar começar uma caminhada ao meu lado, e gratidão a Deus por ter você em minha vida.</p>
+    <p>Você é incrível, doce, amável e simplesmente a mulher mais linda de todo o universo.</p>
+    <p>Eu te amo muito e quero que você saiba disso todos os dias da sua vida.</p>
+    <div class="divider">♡</div>
+    <p class="signature">Com amor,<br><strong>Kilme Campos</strong> ❤️</p>
+  </article>
+</section>
+<footer>Feito com carinho, especialmente para Maria Rita ♡</footer>
+<script>
+function showLetter(){
+ const letter=document.getElementById('letter');
+ letter.classList.add('show');
+ document.getElementById('revealPrompt').style.display='none';
+ setTimeout(()=>letter.scrollIntoView({behavior:'smooth',block:'center'}),120);
+}
+</script>
+</body>
+</html>
